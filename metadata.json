@@ -1,0 +1,6 @@
+{
+  "name": "Othamevents Traiteur",
+  "description": "Site officiel de Othamevents Traiteur au Maroc. Créateurs de moments inoubliables pour vos mariages, anniversaires, baby showers et buffets de naissance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
